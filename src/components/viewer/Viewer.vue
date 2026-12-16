@@ -1055,6 +1055,10 @@ export default defineComponent({
       if (e.key === 'M' && e.shiftKey) {
         this.editMetadata();
       }
+
+      if (e.key === 'S' && e.shiftKey) {
+        this.favoriteCurrent();
+      }
     },
 
     /** Delete this photo and refresh */
